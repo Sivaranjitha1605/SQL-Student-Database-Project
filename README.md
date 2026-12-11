@@ -25,3 +25,20 @@ This project demonstrates basic SQL operations using a Student Database.
 
 ## Project Outcome
 This project helps to understand basic SQL queries and student data analysis.
+
+## Screenshots
+
+### 1. All Students
+![All Students](01_All_Student.png)
+
+### 2. Marks Above 80
+![Marks Above 80](02_Marks_Above_80.png)
+
+### 3. Department-wise Count
+![Department Count](03_Department_Count.png)
+
+### 4. Highest Mark
+![Highest Mark](04_highest_mark.png)
+
+### 5. Trichy Students
+![Trichy Students](05_Trichy_Students.png)
